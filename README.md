@@ -45,6 +45,6 @@ python count_parameters.py
 
 ## Credits
 
-This project is based on and modified from the original work by [Andreaswt](https://github.com/Andreaswt/ai-video-sentiment-model/).
+This project is based on and modified from the work by [Andreaswt](https://github.com/Andreaswt/ai-video-sentiment-model/).
 
 **Original Repository**: https://github.com/Andreaswt/ai-video-sentiment-model/
