@@ -1,0 +1,17 @@
+torch
+torchaudio==2.5.1
+transformers
+scikit-learn
+torchvision
+tqdm
+tensorboard
+modal
+fastapi
+soundfile
+numpy
+pandas
+opencv-python
+
+
+
+
